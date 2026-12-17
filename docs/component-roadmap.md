@@ -19,8 +19,10 @@ Harness API 1 wheel. Both distributions are published and dependency-resolved by
 Harness `handoff` extra, but the extension is not automatically approved, discovered, or bound.
 
 The coordinated public distributions are `ai-agent-handoff==0.3.0` and
-`ai-agent-handoff-harness-extension==1.0.0`. Published Harness `v1.4.0` resolves both
-from PyPI; clean installation grants no execution authority.
+`ai-agent-handoff-harness-extension==1.0.0`. Published Harness `v1.4.0` first resolved both
+from PyPI; current Harness `1.14.2` retains the same passive `handoff` pair, as recorded
+in its [package extras](https://github.com/krivonosoff161/agentic-security-harness/blob/v1.14.2/pyproject.toml).
+Clean installation grants no execution authority.
 
 ## Ordered delivery gates
 

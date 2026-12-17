@@ -115,12 +115,14 @@ def test_component_docs_link_the_current_ecosystem_without_promoting_integration
 
 def test_install_docs_bind_public_packages_and_passive_extra() -> None:
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    roadmap = (ROOT / "docs" / "component-roadmap.md").read_text(encoding="utf-8")
     extension = (ROOT / "docs" / "harness-extension.md").read_text(encoding="utf-8")
 
     for text in (readme, extension):
         normalized = " ".join(text.split())
         assert "Harness `v1.4.0`" in normalized
         assert "public distributions" in normalized
-    assert "agentic-security-harness[handoff]==1.4.0" in readme
+    assert "agentic-security-harness[handoff]==1.14.2" in readme
+    assert "current Harness `1.14.2`" in roadmap
     assert "ai-agent-handoff==0.3.0" in readme
     assert "never automatically approved or bound" in " ".join(extension.split())
