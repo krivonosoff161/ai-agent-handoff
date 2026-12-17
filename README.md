@@ -121,13 +121,18 @@ builds and inspects both artifacts on Linux and Windows across Python 3.9-3.12; 
 
 The coordinated public distributions are `ai-agent-handoff==0.3.0` and
 `ai-agent-handoff-harness-extension==1.0.0`. The nested extension remains dependency-free
-and operator-selected. Published Harness `v1.4.0` resolves this exact pair from PyPI:
+and operator-selected. Published Harness `v1.4.0` first resolved this exact pair from
+PyPI. Current Harness `1.14.2` retains the same passive `handoff` extra and exact pair:
 
 ```bash
-python -m pip install "agentic-security-harness[handoff]==1.4.0"
+python -m pip install "agentic-security-harness[handoff]==1.14.2"
 ```
 
 Installation alone does not approve, discover, bind, or run the extension.
+See the [Harness companion guide](https://github.com/krivonosoff161/agentic-security-harness/blob/v1.14.2/docs/companion-extensions.md),
+[operator lifecycle](https://github.com/krivonosoff161/agentic-security-harness/blob/v1.14.2/docs/extension-operator-lifecycle.md),
+[companion manifest](https://github.com/krivonosoff161/agentic-security-harness/blob/v1.14.2/schemas/companion-extensions.v1.manifest.json),
+and [package extras](https://github.com/krivonosoff161/agentic-security-harness/blob/v1.14.2/pyproject.toml).
 
 ```python
 from agent_guard import decide
